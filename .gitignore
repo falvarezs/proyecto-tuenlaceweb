@@ -1,0 +1,13 @@
+# Carpetas internas de Freebuff
+.freebuff/
+
+# Archivos personales / sensibles (nunca subir al repositorio)
+proton-recovery-phrase.pdf
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Salida de despliegue
+dist/
